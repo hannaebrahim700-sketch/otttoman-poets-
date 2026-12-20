@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شعراء الدولة العثمانية</title>
+<style>
+body{font-family:Tahoma,Arial,sans-serif;background:#f7f0e1;color:#2b2118;margin:0}
+header{background:#5b2c1e;color:#fff;text-align:center;padding:35px 15px}
+header h1{margin:0;font-size:32px}
+header p{color:#f3d9a4}
+main{max-width:900px;margin:auto;padding:20px}
+.card{background:#fff;border:2px solid #d9b36c;border-radius:15px;padding:20px;margin:18px 0;box-shadow:0 3px 10px #0002}
+.card h2{color:#5b2c1e;margin-top:0}
+.years{color:#a36b00;font-weight:bold}
+footer{text-align:center;padding:25px;color:#6b5a45}
+</style>
+</head>
+<body>
+<header>
+<h1>🌙 شعراء الدولة العثمانية</h1>
+<p>رحلة في عالم الشعر والأدب العثماني</p>
+</header>
+<main>
+<div class="card">
+<h2>مقدمة</h2>
+<p>ازدهر الشعر في الدولة العثمانية عبر قرون طويلة، وكان الشعراء يكتبون بالتركية العثمانية والعربية والفارسية، وتناولوا الحب والحكمة والتصوف ومدح السلاطين.</p>
+</div>
+
+<div class="card">
+<h2>فضولي البغدادي</h2>
+<p class="years">1494 - 1556</p>
+<p>من أعظم شعراء العصر العثماني، اشتهر بقصائده في العشق الإلهي، ومن أشهر أعماله ديوانه وملحمة ليلى والمجنون.</p>
+</div>
+
+<div class="card">
+<h2>باقي</h2>
+<p class="years">1526 - 1600</p>
+<p>شاعر البلاط في عهد السلطان سليمان القانوني، عُرف بلقب سلطان الشعراء، وتميز شعره بالفصاحة وقوة المعنى.</p>
+</div>
+
+<div class="card">
+<h2>نديم</h2>
+<p class="years">1681 - 1730</p>
+<p>شاعر عصر التوليب، اشتهر بوصف مجالس الأنس والطبيعة في إسطنبول، وكان شعره قريباً من لغة الناس اليومية.</p>
+</div>
+
+<div class="card">
+<h2>الشيخ غالب</h2>
+<p class="years">1757 - 1799</p>
+<p>من كبار شعراء التصوف، ومن أشهر أعماله حسن وعشق، وهي ملحمة رمزية في الحب والسلوك الصوفي.</p>
+</div>
+
+<div class="card">
+<h2>نامق كمال</h2>
+<p class="years">1840 - 1888</p>
+<p>شاعر وكاتب من رواد الأدب الحديث، دعا في شعره إلى الحرية والوطن، واشتهر بقصيدته قصيدة الحرية.</p>
+</div>
+</main>
+<footer>أُعدّ هذا الموقع حباً في الأدب والشعر 🌙</footer>
+</body>
+</html>
